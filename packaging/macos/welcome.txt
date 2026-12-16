@@ -1,0 +1,13 @@
+Concert7 @VERSION@ - open source true stereo reverb
+
+This installs the Concert7 Audio Unit, VST3 plugin and standalone app (choose the parts under "Customize").
+
+Impulse responses required
+Concert7 does not include impulse responses. After installing, open Concert7 in your DAW: its setup screen
+guides you through installing an impulse response library you downloaded (it is tested with two Bricasti
+M7 libraries; other libraries and your own impulse responses work too).
+
+Concert7 is free software (GPLv3; the binaries are distributed under the AGPLv3 because they include JUCE).
+Source code and documentation: https://github.com/pschopen/concert7
+
+Concert7 is not affiliated with Bricasti or with the makers of the libraries.
