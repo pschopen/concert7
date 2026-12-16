@@ -1,12 +1,13 @@
 # Changelog
 
-## Unreleased
+## 0.3.2-beta
 
 - **Libraries renamed to Lib1 and Lib2**: the two M7 libraries Concert7 is tested with are now called Lib1 and Lib2
   (buttons, display, setup screen, host program names); earlier entries below use the new names as well.
 - **No more download buttons**: the setup screen no longer opens any download. Lib1 is no longer available for
   download, but Concert7 still works with it (install an archive or folder you already have). For Lib2 the setup
   screen leads to LiquidSonics' web page, where the archive can be downloaded by hand.
+- Earlier releases are no longer offered for download; this version replaces them.
 
 ## 0.3.1-beta
 
